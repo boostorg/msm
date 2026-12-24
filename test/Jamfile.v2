@@ -54,6 +54,8 @@ test-suite msm-unit-tests
     [ run OrthogonalDeferredEuml.cpp : : : <toolset>msvc-14.3,<address-model>32:<build>no ]
     # GCC has a bug in std::type_info::before() that leads to a segfault.
     # Only observable on Windows, though (https://github.com/boostorg/msm/issues/114).
+    [ run SelfContainedArgs.cpp ]
+    [ run SelfContainedEumlTransformation.cpp ]
     [ run Serialize.cpp : : : <toolset>gcc,<target-os>windows:<build>no ]
     [ run SerializeSimpleEuml.cpp : : : <toolset>gcc,<target-os>windows:<build>no ]
     [ run SerializeWithHistory.cpp : : : <toolset>gcc,<target-os>windows:<build>no ]

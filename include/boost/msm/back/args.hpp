@@ -11,6 +11,7 @@
 #ifndef BOOST_MSM_BACK_ARGS_H
 #define BOOST_MSM_BACK_ARGS_H
 
+#include <boost/preprocessor/repetition/enum.hpp>
 #include <boost/preprocessor/repetition/enum_params.hpp>
 #include <boost/preprocessor/arithmetic/sub.hpp>
 #include <boost/preprocessor/punctuation/comma_if.hpp>
