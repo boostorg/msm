@@ -38,6 +38,7 @@ add_executable(boost_msm_tests
     OrthogonalDeferred2.cpp
     OrthogonalDeferred3.cpp
     OrthogonalDeferred4.cpp
+    SelfContainedArgs.cpp
     Serialize.cpp
     SerializeWithHistory.cpp
     SetStates.cpp
@@ -67,6 +68,7 @@ add_executable(boost_msm_euml_tests
     AnonymousEuml.cpp
     CompositeEuml.cpp
     OrthogonalDeferredEuml.cpp
+    SelfContainedEumlTransformation.cpp
     SerializeSimpleEuml.cpp
     SimpleEuml2.cpp
     SimpleEuml.cpp
