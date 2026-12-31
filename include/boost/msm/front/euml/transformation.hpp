@@ -12,6 +12,7 @@
 #define BOOST_MSM_FRONT_EUML_TRANSFORMATION_H
 
 #include <algorithm>
+#include <numeric>
 
 #include <boost/fusion/container/set.hpp>
 
